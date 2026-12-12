@@ -1,0 +1,17 @@
+PyTorch
+
+This section contains my hands-on learning and implementations using PyTorch.
+
+Topics Covered
+
+1. Tensor Fundamentals
+2. Automatic Differentiation (Autograd)
+3. Neural Networks and ANN
+4. Model Training Pipeline
+5. Hyperparameter Optimization
+
+Projects
+
+- Fashion-MNIST Classification using ANN
+
+More implementations and experiments will be added as I progress through Deep Learning.
